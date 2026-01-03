@@ -1,0 +1,11 @@
+streamlit>=1.30
+torch
+transformers
+evaluate
+openai-whisper
+ffmpeg-python
+nltk
+spacy
+numpy
+sentencepiece
+accelerate
